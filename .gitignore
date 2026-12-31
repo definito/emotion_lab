@@ -127,3 +127,9 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# src for uv
+src/
+.python-version
+pyproject.toml
+uv.lock
